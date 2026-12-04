@@ -83,6 +83,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3798-largest-even-number](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/3798-largest-even-number/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -243,6 +244,7 @@
 | [0283-move-zeroes](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Naman-Katiyar/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
